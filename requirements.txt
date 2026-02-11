@@ -1,0 +1,12 @@
+PyPDF2
+Django
+docx2txt
+joblib
+matplotlib
+nltk
+numpy
+pandas
+seaborn
+scikit-learn
+textract
+wordcloud
