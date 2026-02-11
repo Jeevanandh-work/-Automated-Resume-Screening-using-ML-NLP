@@ -1,55 +1,102 @@
+📄 Automated Resume Screening using ML & NLP
+📌 Project Overview
 
-# Resume Screening Using NLP
+This project is an Automated Resume Screening System built using Machine Learning and Natural Language Processing (NLP).
+It analyzes resumes, extracts key information, and classifies candidates into relevant job domains with a scoring mechanism. The goal is to simplify and speed up the recruitment screening process using data-driven techniques.
 
+🚀 Features
 
+Resume text extraction from PDF files
 
+Text preprocessing (tokenization, stopword removal, cleaning)
 
-## Project Overview
-This project leverages Natural Language Processing (NLP) to automate and optimize the process of screening resumes. By analyzing the text content of resumes, the model can extract key information, assess suitability for specific roles, and streamline the recruitment process.
+TF-IDF vectorization for feature extraction
 
-## Features
+Candidate classification using KNN
 
-- Extracts structured data from resumes.
-- Analyzes resumes for keyword relevance and job fit.
-- Provides scoring mechanisms for shortlisting candidates.
-- Designed for integration into end-to-end recruitment systems.
+Keyword-based resume scoring system
 
-## Installation
+Domain prediction (Data Science, Web Dev, etc.)
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/Durgesh5863/Resume-Screening-Using-NLP.git
-   ```
+Data visualization with pie charts and word clouds
 
-2. Navigate to the project directory:
-```bash
+🛠️ Technologies Used
+
+Python
+
+Pandas
+
+NumPy
+
+Scikit-learn
+
+NLTK
+
+Matplotlib
+
+Seaborn
+
+WordCloud
+
+📂 Project Structure
+Resume-Screening-Using-NLP/
+│── resume_analyzer.py
+│── dataset/
+│── sample_resumes/
+│── outputs/
+│── README.md
+
+▶️ How to Run
+
+Clone the repository
+
+git clone https://github.com/your-username/resume-screening-nlp.git
 cd resume-screening-nlp
-```
 
-3. Install the required dependencies:
-```bash
+
+Install dependencies
+
 pip install -r requirements.txt
-```
-## Usage
-1. Place resumes in the `media` folder
-2. Run the notebook file to process the resume
-3. View the results in the `media` directory.
-## Dataset
 
-The dataset used for this project includes anonymized resumes and job descriptions. Ensure compliance with privacy regulations when using real data.
-## Technologies Used
-- Python
-- NLP Libraries (SpaCy, NLTK, etc.)
-- Pandas for data handling
-- Jupyter Notebook for development and visualization
-## Contribution
 
-Contributions are welcome! Please fork the repository and create a pull request.
-## License
+Run the project
 
-This project is licensed under the MIT License.
-## Contact
+python resume_analyzer.py
 
-For questions or collaborations, please reach out to: **Durgesh Babu P**
 
-Email: durgeshbabu5863@gmail.com
+Provide the resume PDF path inside the script if required.
+
+📊 Output
+
+Resume category prediction
+
+Resume score
+
+Visualization charts
+
+Extracted resume text
+
+🎯 Learning Outcomes
+
+Applied NLP techniques for text analysis
+
+Built ML classification pipeline
+
+Implemented real-world recruitment use case
+
+Improved skills in data preprocessing and model evaluation
+
+📌 Future Improvements
+
+Add deep learning models
+
+Build web interface (Streamlit/Flask)
+
+Support multiple resume formats
+
+Deploy as web app
+
+👨‍💻 Author
+
+Jeevanandh M
+Data Science & ML Enthusiast
